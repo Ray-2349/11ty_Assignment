@@ -1,23 +1,8 @@
 ---
 title: Gallery
-layout: base.njk
+layout: gallery.njk
+permalink: gallery.html
 ---
-##  
+##  Welcome to my gallery.
 
-Welcome to my eleventy.
-
-<is-land on:visible>
-
-<div id="counter" v-scope="{ count:0 }">
-<p>Count: <span v-text="count"><span></p>
-<button @click="count++">Add one</button>
-<div>
-
-<template data-island>
-<script type="module">
-    import { createApp } from './js/petite-vue.js'
-    createApp().mount('#counter')
-</script>
-
-</template>
-</is-land>
+Please press all buttons

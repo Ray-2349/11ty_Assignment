@@ -1,0 +1,49 @@
+---
+base.njk
+---
+<head>
+<link rel="stylesheet" href="css/CSS.css">
+<script type="module" src="js/is-land.js"></script>
+{% include "navbar.html" %}
+</head>
+{{ content | safe }}
+
+<div id="gallery" v-scope="{ active: 'all' }">
+  <div class="filters">
+    <button @click="active = 'all'" :class="{ on: active === 'all' }" :aria-pressed="active === 'all'">All</button>
+    <button @click="active = 'Fish'" :class="{ on: active === 'Fish' }" :aria-pressed="active === 'sketches'">Fish</button>
+    <button @click="active = 'Frames'" :class="{ on: active === 'Frames' }" :aria-pressed="active === 'photos'">Frames</button>
+    <button @click="active = 'Misc'" :class="{ on: active === 'Misc' }" :aria-pressed="active === 'type'">Misc</button>
+  </div>
+  <section class ="topic" v-show="active === 'all' || active === 'Fish'">
+    <h3>Fish</h3>
+    <img src="img/Fish/giant squid.jpg" alt="Squid">
+    <img src="img/Fish/great white shark.jpg" alt="Shark">
+  </section>
+  <section class ="topic" v-show="active === 'all' || active === 'Frames'">
+   <h3>Frames</h3>
+   <img src="img/Frames/follie.webp" alt="Follie">
+   <img src="img/Frames/grendel.jpg" alt="Grendel">
+  </section>
+  <section class ="topic" v-show="active === 'all' || active === 'Misc'">
+    <h3>Misc</h3>
+    <img src="img/Misc/eagle.jpg" alt="Eagle">
+    <img src="img/Misc/emperor.jpg" alt="Emperor">
+  </section>
+</div>
+
+  <template data-island>
+    <script type="module">
+      import { createApp } from './js/petite-vue.js'
+      createApp().mount('#gallery')
+    </script>
+  </template>
+
+</is-land>
+<is-land on:visible>
+  <template data-island>
+    <div id="scene-container"></div>
+    <script type="module" src="js/threeScene.js"></script>
+  </template>
+</is-land>
+

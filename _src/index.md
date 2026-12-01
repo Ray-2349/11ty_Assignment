@@ -45,14 +45,8 @@ Welcome to my eleventy.
       }
 
       createApp({ Counter }).mount('#counters')
-    </script>
+
+</script>
   </template>
 
-</is-land>
-
-<is-land on:visible>
-  <template data-island>
-    <div id="scene-container"></div>
-    <script type="module" src="js/threeScene.js"></script>
-  </template>
 </is-land>
