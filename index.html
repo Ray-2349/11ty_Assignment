@@ -16,6 +16,10 @@
 </head>
 <body>
 
+<nav class="site">
+    <a href="index.html">Home</a> <a href="gallery.html">Gallery</a>
+</nav>
+
  <h2>Hello</h2>
 <p>Welcome to my eleventy.</p>
 <is-land on:visible>
@@ -50,16 +54,11 @@ count: props.initialCount,
 increment() { this.count++ }
 }
 }</p>
-<p>createApp({ Counter }).mount('#counters')
+<p>createApp({ Counter }).mount('#counters')</p>
 </script>
-</template></p>
-</is-land>
-<is-land on:visible>
-  <template data-island>
-    <div id="scene-container"></div>
-    <script type="module" src="js/threeScene.js"></script>
   </template>
 </is-land>
+
     
 </body>
 </html>

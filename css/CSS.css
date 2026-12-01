@@ -7,3 +7,16 @@ h2{
     text-align: center;
 }
 
+h3{
+    color: azure;
+}
+
+.filters button.on {
+  font-weight: bold;
+  text-decoration: underline;
+}
+.topic img {
+  max-width: 14rem;
+  margin: 0.5rem;
+}
+
